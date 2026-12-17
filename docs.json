@@ -1,0 +1,51 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Grow CRM - Bookings",
+  "colors": {
+    "primary": "#16a34a",
+    "light": "#22c55e",
+    "dark": "#15803d"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "getting-started",
+          "settings"
+        ]
+      },
+      {
+        "group": "Setup",
+        "pages": [
+          "booking-types",
+          "availability"
+        ]
+      },
+      {
+        "group": "Using Bookings",
+        "pages": [
+          "managing-bookings",
+          "public-booking-page",
+          "customer-booking-page",
+          "paid-bookings"
+        ]
+      },
+      {
+        "group": "CRM Integration",
+        "pages": [
+          "calendar",
+          "clients-and-leads"
+        ]
+      },
+      {
+        "group": "Reference",
+        "pages": [
+          "statuses",
+          "emails"
+        ]
+      }
+    ]
+  }
+}
