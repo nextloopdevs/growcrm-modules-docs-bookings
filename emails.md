@@ -32,7 +32,7 @@ are skipped when the booking has no email address.
 | **Complete Payment** | Complete Your Payment - {booking_type} | A public booking is made for a paid booking type. Includes a **Pay Now** button. |
 | **Booking Cancelled** | Booking Cancelled - {booking_type} on {booking_date} | Staff cancel an open booking, or the customer cancels it. |
 | **Booking Rescheduled** | Booking Updated - {booking_type} on {booking_date} | Staff change the date, time, booking type or staff member of an open booking, or move it in the CRM calendar. |
-| **Booking Reminder** | Reminder - {booking_type} on {booking_date} at {booking_time} | The set number of hours before a **Confirmed** booking (**Customer Reminder** setting). Sent once, or again if the booking is moved in the CRM calendar. |
+| **Booking Reminder** | Reminder - {booking_type} on {booking_date} at {booking_time} | The set number of hours before a **Confirmed** booking (**Customer Reminder** setting). Sent once, or again if the booking is moved to a new time. |
 
 ## Team emails
 

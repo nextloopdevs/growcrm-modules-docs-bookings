@@ -31,8 +31,8 @@ soon as you click **Save Changes**.
 | **Calendar reminder for staff** | On | Turns on a reminder on the booking's CRM calendar entry, using the CRM's calendar reminder timing. See **[CRM calendar](/calendar#staff-reminders)**. |
 | **Block times in the staff member's calendar** | On | Times of a staff member's own CRM calendar events are not offered for booking. See **[Availability](/availability#how-free-times-are-worked-out)**. |
 
-Each reminder is sent once per booking. If the booking is moved to a new time in the CRM calendar,
-the reminder can be sent again for the new time.
+Each reminder is sent once per booking. If the booking is moved to a new time, from **Bookings** or
+in the CRM calendar, the reminder can be sent again for the new time.
 
 ## Public Booking Page
 

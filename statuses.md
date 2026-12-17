@@ -32,7 +32,9 @@ Bookings do not change to **Completed** or **No Show** on their own. A **Confirm
 ## Changing a status
 
 Staff with `Manage` or `Admin` change a status by clicking it in the bookings list, or from the edit
-form. For what each change does (calendar entry, emails), see
+form. Staff cannot choose **Awaiting Payment**; only the system sets it. Reopening a closed booking
+(e.g. **Cancelled** back to **Confirmed**) is refused if its time now overlaps another open booking.
+For what each change does (calendar entry, emails), see
 **[Managing bookings](/managing-bookings#changing-the-status)**.
 
 ## Automatic changes

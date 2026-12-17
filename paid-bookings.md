@@ -79,5 +79,10 @@ automatically, and paying it does not change the booking.
 
 ## Cancellations and refunds
 
-Cancelling a paid booking, by staff or by the customer, does **not** refund the payment or cancel
-the invoice. Handle refunds and invoice changes in the CRM's payments and invoices.
+When an **Awaiting Payment** booking is cancelled, by staff or by the customer, its invoice is
+cancelled with the reason "Booking cancelled before payment". If any payment has already been
+recorded against the invoice, it is left unchanged. The same applies when staff set an **Awaiting
+Payment** booking to **Expired**.
+
+Once a booking has been paid, cancelling it does **not** refund the payment or cancel the invoice.
+Handle refunds and invoice changes in the CRM's payments and invoices.

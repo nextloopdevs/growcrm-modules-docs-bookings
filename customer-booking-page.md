@@ -61,13 +61,14 @@ When a customer cancels:
 - the status changes to **Cancelled** and the time becomes free again,
 - the CRM calendar entry is removed,
 - the customer is sent the **Booking Cancelled** email,
-- the staff member is sent the **Booking Cancelled By Customer** email, with the reason.
+- the staff member is sent the **Booking Cancelled By Customer** email, with the reason,
+- for an **Awaiting Payment** booking, the unpaid invoice is cancelled.
 
 After the cut-off, the cancel button is no longer shown. Customers who try to cancel late see: "This
 booking can no longer be cancelled online. Please contact us."
 
-> **No automatic refunds.** Cancelling a paid booking does not refund the payment or change the
-> invoice. Refund the customer from the CRM's payments if needed.
+> **No automatic refunds.** Cancelling a booking that has already been paid does not refund the
+> payment or change the invoice. Refund the customer from the CRM's payments if needed.
 
 ## Book Again
 

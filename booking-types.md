@@ -51,7 +51,8 @@ staff member they were made with.
 ## Inactive vs delete
 
 - **Inactive.** No new bookings can be made for an inactive booking type, from the public page or by
-  staff. Existing bookings are not affected. Use this to retire a booking type that has bookings.
+  staff. Existing bookings are not affected and can still be edited. Use this to retire a booking
+  type that has bookings.
 - **Delete.** Only possible when the booking type has **no bookings at all**, in any status.
   Otherwise the CRM shows: "This booking type has bookings and cannot be deleted. Set it to inactive
   instead." Deleting needs the `Admin` permission.

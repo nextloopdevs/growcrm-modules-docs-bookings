@@ -99,12 +99,21 @@ for availability first. If the booking is still open (**Pending**, **Awaiting Pa
 - its CRM calendar entry is updated, and
 - the customer is sent the **Booking Rescheduled** email ("Booking Updated").
 
-Changing only the customer or notes sends no email.
+The customer reminder is also reset, so it can be sent again for the new time. Changing only the
+customer or notes sends no email.
 
 ## Changing the status
 
 Click a booking's status in the list to open **Change Status**. When you choose **Cancelled**, an
 optional **Reason** box appears. The reason is included in the customer's cancellation email.
+
+**Awaiting Payment** cannot be chosen by staff. It is set by the system for online paid bookings,
+and only appears in the list when it is the booking's current status.
+
+Changing a **Cancelled**, **Expired**, **Completed** or **No Show** booking back to **Pending** or
+**Confirmed** first checks that its time does not overlap another open booking for the same staff
+member. If it does, the change is refused with: "This time is not available. Please choose another
+time."
 
 What happens next depends on the new status:
 
@@ -112,15 +121,16 @@ What happens next depends on the new status:
 |---|---|
 | **Confirmed** | The booking is added to the CRM calendar if it is not already there. If it was **Pending** or **Awaiting Payment**, the customer is sent the **Booking Confirmed** email. Use this to approve a pending booking. |
 | **Pending** | The booking is added to the CRM calendar if it is not already there. |
-| **Cancelled** | The calendar entry is removed. If the booking was open, the customer is sent the **Booking Cancelled** email. |
-| **Expired** | The calendar entry is removed. No email is sent. |
+| **Cancelled** | The calendar entry is removed. If the booking was open, the customer is sent the **Booking Cancelled** email. If it was **Awaiting Payment**, its unpaid invoice is cancelled. |
+| **Expired** | The calendar entry is removed. No email is sent. If it was **Awaiting Payment**, its unpaid invoice is cancelled. |
 | **Completed** / **No Show** | The status changes. Nothing else happens. |
 
 Bookings never change to **Completed** or **No Show** on their own. See
 **[Booking statuses](/statuses)** for every status.
 
-> **No automatic refunds or invoice changes.** Cancelling a booking does not refund a payment or
-> cancel its invoice. Do this in the CRM's invoices and payments if needed.
+> **No automatic refunds.** Cancelling a booking does not refund a payment. Apart from the unpaid
+> invoice of an **Awaiting Payment** booking, its invoice is not changed. Do this in the CRM's
+> invoices and payments if needed. See **[Paid bookings](/paid-bookings#cancellations-and-refunds)**.
 
 ## Deleting bookings
 
